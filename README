@@ -1,0 +1,2 @@
+The code is tested and developed for lua 5.4
+you need a C compiler that supports C99 to compile C library
